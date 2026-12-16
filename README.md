@@ -52,3 +52,17 @@ pemweb-lab11-kapal-42530028/
 
 ## Repository
 https://github.com/Gus-putra/pemweb-lab11-kapal-42530028
+
+## Hasil Pengujian
+Pengujian dilakukan untuk memastikan seluruh fitur permainan berjalan dengan baik.
+
+Hasil pengujian:
+- Papan permainan berhasil dibuat dengan ukuran 8x8.
+- Kapal ditempatkan secara acak.
+- Serangan HIT dan MISS berjalan.
+- Bot AI dapat memberikan serangan balasan.
+- Statistik serangan diperbarui secara real-time.
+- Status kapal musuh berubah ketika seluruh bagiannya terkena serangan.
+- Modal kemenangan muncul ketika seluruh kapal musuh dihancurkan.
+- Tombol reset mengembalikan permainan ke kondisi awal.
+- Game berhasil dijalankan melalui GitHub Pages.
