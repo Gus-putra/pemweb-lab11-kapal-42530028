@@ -13,6 +13,19 @@ Tactical Naval Combat merupakan game perang kapal laut sederhana yang dibuat men
 - Log pertempuran real-time.
 - Modal kemenangan dan fitur reset permainan.
 
+## Statistik Serangan Pemain
+Game menampilkan statistik serangan secara real-time yang terdiri dari:
+- Total tembakan yang dilakukan pemain.
+- Jumlah serangan HIT.
+- Jumlah serangan MISS.
+- Persentase akurasi serangan.
+
+Rumus akurasi:
+
+Akurasi = (Jumlah HIT / Total Tembakan) × 100%
+
+Statistik akan kembali ke nilai awal ketika permainan di-reset.
+
 ## Teknologi
 - HTML5
 - CSS3
